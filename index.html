@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="imagen/icon.svg" type="image/svg+xml" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Isla del Viejo Soyaltepec</title>
+
+  <!-- Fuentes e iconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Animaciones (AOS) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Lightbox -->
+  <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+
+  <!--  mi Estilos propios -->
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<!-- BOTONES -->
+<button class="dark-toggle">Modo Oscuro🌙 </button>
+<button id="goTop" onclick="scrollToTop()">⬆</button>
+
+<!-- NAV -->
+<header>
+  <div class="container">
+    <nav>
+      <div class="brand">Isla del Viejo Soyaltepec</div>
+      <div class="menu">
+        <a href="#historia">Historia</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#actividades">Actividades</a>
+        <a href="#cultura">Cultura</a>
+        <a href="#gastronomia">Gastronomía</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#fotos">Fotos</a>
+      </div>
+      <div class="hamburger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </nav>
+
+    <div class="menu-mobile" id="menu-mobile">
+      <a href="#historia">Historia</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#actividades">Actividades</a>
+      <a href="#cultura">Cultura</a>
+      <a href="#gastronomia">Gastronomía</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#fotos">Fotos</a>
+    </div>
+  </div>
+</header>
+
+  <!-- HERO -->
+<div class="hero">
+  <div class="hero-slideshow">
+    <img src="imagen/img_4.jpg" alt="Vista 1 de Isla Viejo Soyaltepec" class="active">
+    <img src="imagen/img_2.jpg" alt="Vista 2 de Isla Viejo Soyaltepec">
+    <img src="imagen/img_3.jpg" alt="Vista 3 de Isla Viejo Soyaltepec">
+    <img src="imagen/img_21.jpg" alt="Vista 4 de Isla Viejo Soyaltepec">
+    <img src="imagen/img_27.jpg" alt="Vista 4 de Isla Viejo Soyaltepec">
+    <img src="imagen/img_25.jpg" alt="Vista 5 de Isla Viejo Soyaltepec">
+    <img src="imagen/img_17.jpg" alt="Vista 6 de Isla Viejo Soyaltepec">
+  </div>
+  <div class="hero-text">
+    <h1>Isla del Viejo Soyaltepec</h1>
+    <p>Cultura, tradiciones e historia de nuestra tierra</p>
+  </div>
+</div>
+
+  <!-- NO OLVIDAR PONER VIDEO BIENVENIDA -->
+<div class="video-bienvenida" data-aos="zoom-in">
+  <div class="container">
+    <h2>Descubre y conoce la Isla del Viejo Soyaltepec</h2>
+    <p>Un viaje a través de su historia, cultura y tradiciones.</p>
+    <video controls poster="videos/bienvenida.mp4">
+      <source src="videos/bienvenida.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+  </div>
+</div>
+
+<main>
+  <!-- HISTORIA -->
+  <section id="historia" data-aos="fade-up">
+    <div class="container">
+    
+      <h2>Historia</h2>
+      <p>
+        San Miguel Soyaltepec, conocido también como <b>Isla Viejo Soyaltepec</b>, es un municipio mazateco del estado de Oaxaca,
+        con profundas raíces indígenas y una historia marcada por la fuerza de su gente y el vínculo con el agua.
+      </p>
+
+      <p>
+        El nombre proviene del náhuatl:
+      </p>
+      <p><b>• Soyatl → palma</b>ㅤㅤㅤ<b>• -tepec → cerro de</b></p>
+      <p><b>Traducción: Cerro de palmas</b></p>
+
+      <p>
+        En la antigüedad, el pueblo original de Soyaltepec se encontraba asentado a orillas del río Papaloapan,
+        en una zona fértil donde se cultivaba maíz, frijol y otros productos agrícolas. La comunidad era conocida
+        por su organización comunal y por conservar tradiciones ancestrales, como las fiestas en honor a
+        <b>San Miguel Arcángel</b>, su santo patrono.
+      </p>
+
+      <p>
+        Durante la década de 1950, el gobierno mexicano impulsó la construcción de la
+        <b>Presa Miguel Alemán</b> como parte de un gran proyecto hidroeléctrico. 
+        Con ello, el antiguo pueblo de Soyaltepec quedó sumergido bajo las aguas, 
+        junto con sus calles, casas y recuerdos. Fue un cambio profundo para sus habitantes.
+      </p>
+
+      <p>
+        En 1955, las familias fueron reubicadas en una nueva isla, el actual territorio de
+        <b>Isla Viejo Soyaltepec</b>. Desde entonces, el agua se convirtió en parte esencial de su identidad:
+        fuente de vida, medio de transporte, y símbolo de renacimiento.
+      </p>
+
+      <p>
+        A pesar del desplazamiento, la comunidad logró conservar su lengua mazateca, sus costumbres
+        y su espíritu solidario. Con el paso de los años, el pueblo ha combinado sus raíces tradicionales
+        con nuevas formas de vida, principalmente la <b>pesca</b>, el <b>turismo ecológico</b> y la <b>artesanía local</b>.
+      </p>
+
+      <p>
+        Hoy, Isla Viejo Soyaltepec es reconocida por su entorno natural, sus paisajes rodeados de agua,
+        y por la calidez de su gente, que mantiene viva la memoria del antiguo Soyaltepec bajo las aguas.
+        </p>
+    </div>
+  </section>
+
+    <!-- EN SI O NO PONER -EN PROCESS LÍNEA DE TIEMPO -->
+<section id="linea-tiempo" data-aos="fade-up">
+  <div class="container">
+  <h2>Línea de Tiempo</h2>
+  <ul class="timeline">
+    <li>
+      <strong>Época prehispánica:</strong> 
+      El territorio de Soyaltepec era habitado por comunidades mazatecas que mantenían una organización comunal, 
+      practicaban la agricultura de maíz, chile y frijol, y rendían culto a las fuerzas de la naturaleza.
+    </li>
+    <li>
+      <strong>Siglo XVI:</strong> 
+      Con la llegada de los españoles, el poblado fue evangelizado por frailes dominicos 
+      y se fundó la parroquia en honor a <b>San Miguel Arcángel</b>.
+    </li>
+    <li>
+      <strong>Siglo XIX:</strong> 
+      Soyaltepec se consolidó como un importante centro agrícola y comercial dentro de la región mazateca,
+      manteniendo una fuerte identidad indígena.
+    </li>
+    <li>
+      <strong>1954–1955:</strong> 
+      Se construye la <b>Presa Miguel Alemán</b>, que provoca la inundación del antiguo pueblo de Soyaltepec.  
+      Las familias son reubicadas en una nueva isla, dando origen a la actual <b>Isla Viejo Soyaltepec</b>.
+    </li>
+    <li>
+      <strong>Décadas de 1960–1980:</strong> 
+      La comunidad se reconstruye desde cero. La pesca, la navegación y la agricultura adaptada 
+      al entorno acuático se convierten en las principales actividades económicas.
+    </li>
+    <li>
+      <strong>Década de 1990:</strong> 
+      Comienzan los primeros proyectos de <b>turismo comunitario</b> y conservación ambiental, 
+      impulsados por habitantes locales.
+    </li>
+    <li>
+      <strong>Actualidad:</strong> 
+      Isla Viejo Soyaltepec es reconocida como un destino de <b>turismo ecológico</b> y cultural, 
+      donde se preservan las tradiciones mazatecas, la lengua y las celebraciones patronales.</li>
+    </ul>
+  </div>
+</section>
+    <!-- UBICACIÓN -->
+  <section id="ubicacion" data-aos="fade-up">
+    <div class="container">
+      <div class="card">
+        <h2>Ubicación</h2>
+        <p>
+          Se encuentra en la región del Papaloapan, rodeada por el embalse de la presa Miguel Alemán.
+        </p>
+        <p>• Altitud: 40 msnm</p>
+        <p>• Distrito de Tuxtepec</p>
+        <p>• Parte de la región cultural y natural del Papaloapan</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7401.307774758492!2d-96.502!3d18.150!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c4063f8f0d0b2b%3A0xe123456789abcdef!2sIsla%20Viejo%20Soyaltepec%2C%20Oax.!5e1!3m2!1ses!2smx!4v1758680000000!5m2!1ses!2smx" width="100%" height="300" style="border:0;" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+    <!-- ACTIVIDADES ECONÓMICAS -->
+  <section id="actividades" data-aos="fade-up">
+    <div class="container">
+      <h2>Actividades Económicas</h2>
+      <p>
+  Las principales actividades económicas de la región incluyen la agricultura, la pesca, la ganadería y la producción artesanal, complementadas con el comercio local y el turismo.
+      </p>
+      <div class="activities">
+        <!-- CRIANZA DE PECES -->
+        <div class="activity">
+          <a href="imagen/pez_1.jpg" class="glightbox" data-gallery="peces">
+            <i class="fas fa-water"></i>
+            <i class="fas fa-fish"></i>
+            <h3>Crianza de peces</h3>
+            <p>Mojarra tilapia.</p>
+          </a>
+          <a href="imagen/pez_2.jpg" class="glightbox" data-gallery="peces" style="display:none;"></a>
+          <a href="imagen/pez_3.jpg" class="glightbox" data-gallery="peces" style="display:none;"></a>
+          <a href="imagen/pez_6.jpg" class="glightbox" data-gallery="peces" style="display:none;"></a>
+          <a href="imagen/pez_7.jpg" class="glightbox" data-gallery="peces" style="display:none;"></a>
+          <a href="imagen/pez_8.jpg" class="glightbox" data-gallery="peces" style="display:none;"></a>
+          <a href="imagen/pez_9.jpg" class="glightbox" data-gallery="peces" style="display:none;"></a>
+          <a href="imagen/pez_4.jpg" class="glightbox" data-gallery="peces" style="display:none;"></a>
+          <a href="imagen/pez_5.jpg" class="glightbox" data-gallery="peces" style="display:none;"></a>
+        </div>
+
+        <!-- AGRICULTURA -->
+        <div class="activity">
+          <a href="imagen/agricul_1.jpg" class="glightbox" data-gallery="agricultura">
+            <i class="fas fa-tractor"></i>
+            <i class="fas fa-seedling"></i>
+            <h3>Agricultura</h3>
+            <p>Maíz, frijol, plátano.</p>
+          </a>
+          <a href="imagen/agricul_2.jpg" class="glightbox" data-gallery="agricultura" style="display:none;"></a>
+          <a href="imagen/agricul_3.jpg" class="glightbox" data-gallery="agricultura" style="display:none;"></a>
+          <a href="imagen/agricul_4.jpg" class="glightbox" data-gallery="agricultura" style="display:none;"></a>
+        </div>
+
+        <!-- GANADERÍA -->
+        <div class="activity">
+          <a href="imagen/ganaderia_1.jpg" class="glightbox" data-gallery="ganaderia">
+            <i class="fas fa-cow"></i>
+            <i class="fas fa-seedling"></i>
+            <h3>Ganadería</h3>
+            <p>Ganado y porcinos.</p>
+          </a>
+          <a href="imagen/ganaderia_2.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+          <a href="imagen/ganaderia_3.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+          <a href="imagen/ganaderia_4.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+          <a href="imagen/ganaderia_5.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+          <a href="imagen/ganaderia_6.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+          <a href="imagen/ganaderia_7.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+          <a href="imagen/ganaderia_8.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+          <a href="imagen/ganaderia_9.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+          <a href="imagen/ganaderia_10.jpg" class="glightbox" data-gallery="ganaderia" style="display:none;"></a>
+        </div>
+
+        <!-- TURISMO -->
+        <div class="activity">
+          <a href="imagen/presa.jpg" class="glightbox" data-gallery="turismo">
+            <i class="fas fa-umbrella-beach"></i>
+            <h3>Turismo</h3>
+            <p>Paseos en lancha y vistas panorámicas.</p>
+          </a>
+          <a href="imagen/presa_1.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_2.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_3.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_4.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_5.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_6.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_7.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_8.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_9.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_10.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_11.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+          <a href="imagen/presa_12.jpg" class="glightbox" data-gallery="turismo" style="display:none;"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- CULTURA -->
+<section id="cultura" data-aos="fade-up">
+  <div class="container">
+    <div class="card">
+      <h2>Tradiciones y Costumbres</h2>
+      <p>
+        En la Isla del Viejo Soyaltepec, las tradiciones mazatecas se mantienen vivas como parte de la
+        identidad colectiva. La <strong>devoción a San Miguel Arcángel</strong> es una de las más importantes;
+        cada 29 y 30 de septiembre se celebra su fiesta patronal con misas, procesiones, música de banda,
+        cohetes y bailes populares en el atrio de la iglesia.
+      </p>
+      <p>
+        <strong>· Día de Muertos</strong>, las familias elaboran altares con flores, velas, fotografías y
+        alimentos tradicionales. Se visitan los panteones y se realizan ofrendas acompañadas de cantos
+        en mazateco, preservando la conexión espiritual con los antepasados.
+      </p>
+      <p>
+        <strong>· Actividades artesanales</strong> siguen siendo una fuente de orgullo y sustento para muchas
+        familias. Las mujeres elaboran huipiles y bordados con motivos florales y animales, mientras que los
+        hombres trabajan la madera de cedro en la carpintería y la construcción de lanchas.
+      </p>
+      <p>
+        <strong>· Lengua mazateca</strong> se conserva en la vida cotidiana y en los eventos culturales. En las
+        escuelas, los niños aprenden canciones, poemas y relatos en su idioma materno, fortaleciendo su
+        sentido de pertenencia.
+      </p>
+      <p>
+        <strong>· Cultura oral</strong> también ocupa un lugar especial. Historias como la de la “Peña de la Doncella”
+        o los relatos sobre el antiguo Soyaltepec son contados por los mayores, transmitiendo el valor de su
+        herencia y las enseñanzas del pasado a las nuevas generaciones.
+      </p>
+      <h2>Historias y Leyendas</h2>
+      <!-- BOTONES DE HISTORIAS -->
+      <div class="btn-container">
+        <button class="btn-historias" id="btnHistoria1">📖 La Bella de la Peña</button>
+        <button class="btn-historias" id="btnHistoria2">🌊 La Doncella del Lago</button>
+        <button class="btn-historias" id="btnHistoria3">🐟 La Leyenda del Pescador y el Espíritu del Río</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL 1 -->
+<div id="modal1" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" data-close="modal1">&times;</span>
+    <h3>La Bella de la Peña</h3>
+    <p>
+      Cuentan los habitantes que, en noches de luna llena, una figura femenina aparece sobre la Peña que mira hacia la presa.
+      Se dice que es el espíritu de una joven mazateca que esperaba a su amado cuando las aguas inundaron el antiguo pueblo
+      de Soyaltepec. Desde entonces, su silueta se ve reflejada en el lago, iluminada por la luna, recordando el amor que
+      desafió al tiempo y al agua.
+    </p>
+  </div>
+</div>
+
+<!-- MODAL 2 -->
+<div id="modal2" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" data-close="modal2">&times;</span>
+    <h3>La Doncella del Lago</h3>
+    <p>
+      Los pescadores dicen que, al amanecer, cuando el agua está quieta, puede verse a una mujer vestida de blanco
+      caminar sobre las aguas del embalse. Protege a quienes pescan con respeto, pero castiga a quienes desperdician o
+      contaminan el lago. Muchos creen que es la guardiana espiritual de las aguas que cubren al viejo Soyaltepec.
+    </p>
+  </div>
+</div>
+
+<!-- MODAL 3 -->
+<div id="modal3" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" data-close="modal3">&times;</span>
+    <h3>El Pescador y el Espíritu del Río</h3>
+    <p>
+      Hace muchos años, un pescador solitario pedía a los dioses tener abundancia. Una noche, un espíritu del río se le apareció
+      y le ofreció peces a cambio de nunca volver a pescar más de lo necesario. El hombre rompió su promesa y el río lo arrastró
+      entre sus aguas. Desde entonces, los ancianos cuentan que aún puede escucharse su voz cuando el viento sopla sobre la presa.
+    </p>
+  </div>
+</div>
+
+
+    <!-- GASTRONOMÍA -->
+  <section id="gastronomia" data-aos="fade-up">
+    <div class="container">
+        <h2>Gastronomía</h2>
+        <p>
+          Destacan la mojarra frita o en caldo, tamales mazatecos, mole de guajolote y bebidas tradicionales
+          como el atole.
+        </p>
+        <div class="activities">
+          <!-- MOJARRA FRITA -->
+          <div class="activity"> 
+            <a href="imagen/comida_1.jpg" class="glightbox" data-gallery="Mojarra">
+              <i class="fas fa-fish"></i>
+              <h3>Mojarra frita</h3>
+              <p>Plato típico de la región.</p>
+            </a>
+              <a href="imagen/comida_2.jpg" class="glightbox" data-gallery="Mojarra" style="display:none;"></a>
+              <a href="imagen/comida_9.jpg" class="glightbox" data-gallery="Mojarra" style="display:none;"></a>
+              
+          </div>
+
+          <!-- TAMALES -->
+        <div class="activity">
+            <a href="imagen/comida_5.jpg" class="glightbox" data-gallery="comida">
+              <i class="fas fa-drumstick-bite"></i>
+              <i class="fas fa-seedling"></i>
+              <h3>comida tipicas</h3>
+              <p>Rellenos de carne, mole o verduras.</p>
+            </a>  
+            <a href="imagen/comida_6.jpg" class="glightbox" data-gallery="comida" style="display:none;"></a>
+            <a href="imagen/comida_3.jpg" class="glightbox" data-gallery="comida" style="display:none;"></a>
+            <a href="imagen/comida_7.jpg" class="glightbox" data-gallery="comida" style="display:none;"></a>
+            <a href="imagen/comida_8.jpg" class="glightbox" data-gallery="comida" style="display:none;"></a>
+          </div>
+    </div>
+  </section>
+
+<!-- FLORA Y FAUNA - ISLA DEL VIEJO SOYALTEPEC -->
+<section id="flora-fauna" data-aos="fade-up">
+  <div class="container">
+    <div iv class="card">
+      <h2>Flora y Fauna</h2>
+      <p>
+        La<strong>Isla del Viejo Soyaltepec</strong>, ubicada en el municipio de 
+        <strong>San Miguel Soyaltepec</strong>, es un espacio rodeado por las aguas 
+        de la presa Miguel Alemán. Su entorno natural conserva una gran variedad 
+        de flora y fauna típica de la región mazateca.
+      </p>
+      <p><br><strong>Flora:</strong> Predominan árboles frutales como el mango, plátano, papaya y guayaba, 
+        además de especies maderables como el cedro y la caoba. La vegetación tropical 
+        le da a la isla un aspecto verde y fresco durante todo el año.</p>
+      <p><br><strong>Fauna:</strong> En los alrededores se pueden observar aves como garzas, chachalacas y loros, 
+        así como animales terrestres como iguanas, armadillos y venados. En las aguas de la presa 
+        abundan especies de peces como la mojarra, el robalo y el bagre, importantes para la pesca local.</p>
+      </div>
+    </div>
+    <!-- Galería de círculos dentro del card -->
+      <div class="thumbnails">
+        <a href="imagen/fauna.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/fauna.jpg" alt="Iguana"></a>
+        <a href="imagen/fauna_1.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/fauna_1.jpg" alt="Pez mojarra"></a>
+        <a href="imagen/flora.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/flora.jpg" alt="Árbol de mango"></a>
+        <a href="imagen/flora_2.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/flora_2.jpg" alt="Garza"></a>
+        <a href="imagen/flora_3.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/flora_3.jpg" alt="Mojarra"></a>
+        <a href="imagen/flora_5.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/flora_5.jpg" alt="Venado"></a>
+        <a href="imagen/flora_6.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/flora_6.jpg" alt="Árbol de plátano"></a>
+        <a href="imagen/flora_7.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/flora_7.jpg" alt="Pez robalo"></a>
+        <a href="imagen/flora_8.jpg" class="glightbox" data-gallery="flora-fauna"><img src="imagen/flora_8.jpg" alt="Árbol de papaya"></a>
+  </div>
+<!-- Lightbox para imagen grande -->
+<div id="lightbox" class="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-content" id="lightbox-img">
+  <div id="caption"></div>
+</div>
+
+  </div>
+</section>
+
+
+
+
+  <!-- EVENTOS -->
+  <section id="eventos" data-aos="fade-up">
+    <div class="container">
+        <h2>Eventos y Fiestas</h2>
+      <ul>
+        <li>29 Septiembre – Fiesta Patronal de San Miguel Arcángel 🎉</li>
+        <li>1 y 2 de Noviembre – Día de Muertos 🌼</li>
+        <li>24 de octubre – Festival de San Rafael 🎶</li>
+        <li>Semana Santa – Procesiones y tradiciones ✝️</li>
+      </ul>
+    </div>
+  </section>
+
+
+    <!-- TESTIMONIOS -->
+  <section id="testimonios" data-aos="fade-up">
+    <div class="container">
+      <div class="card">
+      <h2>Testimonios</h2>
+      <blockquote>“La isla es un lugar mágico, rodeado de agua y tradiciones mazatecas.”</blockquote>
+      <blockquote>“Aquí la pesca y la fe se viven como parte de la vida diaria.”</blockquote>
+      </div>
+    </div>
+  </section>
+
+<!-- GALERÍA -->
+  <section id="fotos" data-aos="fade-up">
+    <div class="container">
+      <h2>Galería de Fotos</h2>
+      <div class="galeria">
+        <a href="imagen/img_25.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_5.jpg" alt="Iglesia de Isla Viejo Soyaltepec"></a>     
+        <a href="imagen/img_18.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_50.jpg" alt="Pesca"></a>
+        <a href="imagen/img_45.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_12.jpg" alt="Fiesta"></a>
+        <a href="imagen/img_1.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_2.jpg" alt="Fiesta"></a>
+        <a href="imagen/img_8.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_13.jpg" alt="Fiesta"></a>
+        <a href="imagen/img_15.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_16.jpg" alt="Fiesta"></a>
+        <a href="imagen/img_19.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_28.jpg" alt="Fiesta"></a>
+        <a href="imagen/img_10.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_11.jpg" alt="Fiesta"></a>
+        <a href="imagen/img_9.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_20.jpg" alt="Fiesta"></a>
+        <a href="imagen/img_35.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/img_1.jpg" alt="Cultura"></a>
+        <a href="imagen/img_4.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/presa_10.jpg" alt="Turismo"></a>
+        <a href="imagen/presa_1.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/presa_2.jpg" alt="Turismo"></a>
+        <a href="imagen/presa_5.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/presa_4.jpg" alt="Turismo"></a>
+        <a href="imagen/presa_7.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/presa_6.jpg" alt="Turismo"></a>
+        <a href="imagen/presa_9.jpg" class="glightbox" data-gallery="fotos"><img src="imagen/presa_8.jpg" alt="Turismo"></a>
+      </div>
+    </div> 
+  </section>
+</main>
+
+
+  <footer>
+    © <span id="year"></span> Isla Viejo Soyaltepec, Oaxaca | Página diseñada por alumnos del TecNm
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+
+  <!-- Lightbox -->
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script>
+    const lightbox = GLightbox({ selector: '.galeria a, .glightbox' });
+  </script>
+</body>
+</html>

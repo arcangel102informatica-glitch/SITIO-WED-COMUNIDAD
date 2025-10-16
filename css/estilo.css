@@ -1,0 +1,907 @@
+:root {
+  --rojo: #3217cc;
+  --naranja: #ee1400;
+  --verde: #2a2a9d;
+  --turquesa: #06d6a0;
+  --muted: #444;
+  --radius: 14px;
+  --maxw: 1500px;
+  --bg-claro: #fffdf9;
+  --bg-oscuro: #121212;
+  --texto-claro: #111;
+  --texto-oscuro: #f5f5f5;
+  font-family: "Roboto", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: var(--texto-claro);
+  line-height: 1.6;
+  background: var(--bg-claro);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+/* =========================
+  MODO OSCURO
+========================= */
+.dark-mode {
+  background: var(--bg-oscuro);
+  color: var(--texto-oscuro);
+}
+.dark-mode h2,
+.dark-mode p,
+.dark-mode a {
+  color: var(--texto-oscuro);
+}
+.dark-mode .card,
+.dark-mode .activity,
+.dark-mode .menu-mobile {
+  background: #1e1e1e;
+  color: var(--texto-oscuro);
+}
+.dark-mode footer {
+  background: #1a1a1a;
+  border-top: 1px solid #333;
+}
+
+/* =========================
+  BOTONES FLOTANTES
+========================= */
+.dark-toggle {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background: var(--rojo);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  z-index: 1000;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+.dark-toggle:hover {
+  transform: scale(1.1);
+}
+
+#goTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--verde);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 1000;
+  font-size: 18px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+#goTop:hover {
+  transform: scale(1.1) rotate(10deg);
+  background: var(--turquesa);
+}
+
+/* =========================
+  HEADER
+========================= */
+header {
+  background: linear-gradient(90deg, var(--rojo), var(--naranja));
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.container {
+  width: 90%;
+  height: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.brand {
+  font-family:  cursive;
+  font-size: 1.6rem;
+}
+
+.menu {
+  display: flex;
+  gap: 18px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+.menu a:hover {
+  color: var(--turquesa);
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* MENÚ MÓVIL */
+.menu-mobile {
+  display: none; /* oculto por defecto */
+  flex-direction: column;
+  background: var(--rojo);
+  padding: 12px;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 200px;
+  z-index: 999;
+}
+
+.menu-mobile a {
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Cuando el menú está activo */
+.menu-mobile.active {
+  display: flex; /* ahora se muestra */
+}
+
+/* Animación de hamburguesa al abrir */
+.hamburger.open div:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.open div:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.open div:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* MEDIA QUERY para móviles */
+@media (max-width: 768px) {
+  .menu {
+    display: none; /* oculta menú de escritorio */
+  }
+  .hamburger {
+    display: flex; /* muestra hamburguesa */
+  }
+}
+
+
+/* =========================
+  HERO
+========================= */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+/* ===== SLIDES ===== */
+.hero-slideshow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-slideshow img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+/* Imagen visible */
+.hero-slideshow img.active {
+  opacity: 1;
+}
+
+.hero img {
+  background-image: linear-gradient(180deg, #0000008c 0%, #0000008c 100%), url('../imagen/img_4.jpg');
+  background-size: cover;
+  clip-path: polygon(0 0, 100% 0, 100% 80%, 50% 95%, 0 80%);
+  z-index: -1;
+  width: 100%;
+  height: 75vh;
+  object-fit: cover;
+  filter: brightness(100%);
+}
+.hero-text {
+  position: absolute;
+  z-index: 2;
+  text-align: center;
+  top: 25%;
+  left: auto;
+  padding: 20px 40px;
+  
+}
+
+.hero-text h1 {
+  font-size: 2.9rem;
+  font-family: "Merienda", cursive;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.908);
+}
+.hero-text p {
+  font-size: 1.9rem;
+  font-family: 'Roboto', sans-serif;
+  margin-top: 10px;
+  text-shadow: 1px 1px 4px rgb(0, 0, 0, 0.908);
+}
+
+/* =========================
+  SECCIONES CON ANIMACIÓN
+========================= */
+main {
+  padding: 40px 16px;
+}
+section {
+  margin-bottom: 50px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+h2 {
+  color: var(--rojo);
+  margin-bottom: 14px;
+}
+
+/* =========================
+   LÍNEA DE TIEMPO
+========================= */
+#historia {
+  margin: 40px auto;
+  padding: 15px 10px;
+  background-color: #f0f8f6;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  max-width: 1200px; /* evita que se expanda demasiado */
+}
+#historia h2 {
+  text-align: center;
+  color: #004d40;
+  margin-bottom: 25px;
+  font-family: 'Merienda', cursive;
+}
+
+/* =========================
+   LÍNEA DE TIEMPO
+========================= */
+#linea-tiempo {
+  margin: 40px auto;
+  padding: 15px 10px;
+  background-color: #f0f8f6;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  max-width: 1200px; /* evita que se expanda demasiado */
+}
+
+#linea-tiempo h2 {
+  text-align: center;
+  color: #004d40;
+  margin-bottom: 25px;
+  font-family: 'Merienda', cursive;
+}
+
+.timeline {
+  list-style: none;
+  padding-left: 25px;
+  border-left: 4px solid #00796b;
+  position: relative;
+  margin: 0 auto;
+}
+
+.timeline li {
+  margin-bottom: 18px;
+  padding-left: 15px;
+  position: relative;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  background-color: #00796b;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #c8e6c9;
+}
+
+.timeline li strong {
+  color: #004d40;
+  font-weight: bold;
+}
+
+.timeline li b {
+  color: #00796b;
+}
+
+
+/* =========================
+  CARDS
+========================= */
+.card {
+  margin: 40px auto;
+  padding: 15px 10px;
+  border-radius: 12px;
+  background-color: #f0f8f6;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.245);
+  max-width: 1200px;
+}
+
+.card h2 {
+  text-align: center;
+  color: #004d40;
+  margin-bottom: 25px;
+  font-family: 'Merienda', cursive;
+}
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* =========================
+  ACTIVIDADES
+========================= */
+.activities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.activity {
+  text-align: center;
+  margin: 10px;
+  padding: 25px;
+  background: #fff7f2;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 12px rgba(0, 0, 0, 0.003);
+  transition: transform 0.3s ease;
+  position: relative;
+}
+.activity:hover {
+  transform: scale(1.05);
+}
+.activity i {
+  font-size: 40px;
+  color: var(--naranja);
+  margin-bottom: 10px;
+
+}
+.activities a {
+  text-decoration: none;  
+  color: var(--rojo);     
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.activities a:hover {
+  color: var(--naranja);  /* Cambia de color al pasar el mouse */
+}
+
+/* =========================
+  TESTIMONIOS
+========================= */
+#testimonios blockquote {
+  font-style: italic;
+  margin: 1em 0;
+  padding-left: 1em;
+  border-left: 3px solid var(--rojo);
+}
+
+/* =========================
+  EVENTOS
+========================= */
+#eventos ul {
+  list-style: none;
+  padding: 0;
+}
+#eventos li {
+  margin: 0.5em 0;
+  font-weight: bold;
+}
+
+/* =========================
+  VIDEO BIENVENIDA
+========================= */
+.video-bienvenida {
+  margin: 2em 0;
+  text-align: center;
+}
+.video-bienvenida h2 {
+  margin-bottom: 1em;
+}
+
+.video-bienvenida video {
+  width: 70%;      /* ancho deseado */
+  max-width: 600px; /* opcional: que no pase de 600px */
+  height: auto;     /* mantiene proporción */
+  display: block;
+  margin: 0 auto;   /* centra el video */
+}
+
+/* =========================
+  GALERIA / CARRUSEL
+========================= */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+.slides img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.prev { left: 10px; }
+.next { right: 10px; }
+
+
+/* =========================
+  fOOTER
+========================= */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #fff;
+  border-top: 1px solid #eee;
+  color: var(--muted);
+}
+.dark-mode footer {
+  background: #1a1a1a;
+  color: var(--texto-oscuro);
+}
+
+/* =========================
+  RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .menu { display: none; }
+  .hamburger { display: flex; }
+}
+
+/* =========================
+  GALERÍA DE IMÁGENES
+========================= */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+.galeria img {
+  width: 100%;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  position: relative;
+}
+.galeria img:hover {
+  transform: scale(1.08);
+  filter: brightness(0.9) contrast(1.1);
+}
+
+/* =========================
+  ESTILOS PARA GLIGHTBOX
+========================= */
+
+/* Fondo más oscuro */
+.glightbox-container {
+  background: rgba(0, 0, 0, 0.95) !important;
+}
+
+/* Flechas izquierda/derecha */
+.glightbox-button-prev,
+.glightbox-button-next {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-radius: 50%;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.glightbox-button-prev:hover,
+.glightbox-button-next:hover {
+  background: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Iconos dentro de las flechas */
+.glightbox-button-prev svg,
+.glightbox-button-next svg {
+  width: 24px;
+  height: 24px;
+  fill: #fff;
+}
+
+/* Botón cerrar (X) */
+.glightbox-close {
+  top: 20px !important;
+  right: 20px !important;
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 0, 0, 0.7) !important;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.glightbox-close:hover {
+  background: rgba(255, 0, 0, 1) !important;
+}
+
+.glightbox-close svg {
+  width: 20px;
+  height: 20px;
+  fill: #fff;
+}
+/* =========================
+   ESTILOS GENERALES
+========================= */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background-color: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+
+h2, h3 {
+  color: #004d40;
+  font-family: 'Merienda', cursive;
+  
+}
+
+/* =========================
+   NAVBAR
+========================= */
+header {
+  background-color: #004d40; /* Verde oscuro elegante */
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.brand {
+  font-family: 'Merienda', cursive;
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+/* Enlaces del menú */
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: #ffd54f; /* Amarillo suave */
+  text-decoration: underline;
+}
+
+/* =========================
+   MENÚ MÓVIL
+========================= */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 2px;
+}
+
+.menu-mobile {
+  display: none;
+  flex-direction: column;
+  background-color: #004d40;
+  text-align: center;
+  transition: max-height 0.3s ease;
+}
+
+.menu-mobile a {
+  color: #fff;
+  padding: 12px 0;
+  text-decoration: none;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-weight: 500;
+}
+
+.menu-mobile a:hover,
+.menu-mobile a.active {
+  background-color: rgba(255,255,255,0.1);
+  color: #ffd54f;
+}
+
+.menu-mobile.active {
+  display: flex;
+}
+/* =========================
+  GALERÍA DE FOTOS
+========================= */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+.galeria img {
+  width: 100%;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #004d40;
+  color: #fff;
+  font-size: 0.9em;
+  margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .container {
+    width: 95%;
+  }
+}
+
+/* =========================
+   ENLACES Y BOTONES OPCIONALES
+========================= */
+a {
+  color: #00796b;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #004d40;
+}
+
+/* Botones */
+/* Contenedor de botones */
+.btn-container {
+  text-align: center;
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn-historias {
+  background-color: #006400;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn-historias:hover {
+  background-color: #228b22;
+  transform: scale(1.05);
+}
+
+/* MODALES */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  padding: 1em;
+}
+
+.modal-contenido {
+  background-color: #fff;
+  padding: 2em;
+  border-radius: 15px;
+  max-width: 600px;
+  text-align: justify;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.cerrar {
+  position: absolute;
+  top: 10px; right: 15px;
+  font-size: 1.5em;
+  cursor: pointer;
+  color: #333;
+  transition: 0.3s;
+}
+
+.cerrar:hover {
+  color: red;
+}
+
+/* =========================
+   galeria de flora y fauna
+========================= */
+#galeria-flora-fauna {
+  padding: 50px 0;
+  background-color: #f0f8f5;
+}
+
+#galeria-flora-fauna h2 {
+  text-align: center;
+  color: #2a5d34;
+  margin-bottom: 30px;
+}
+/* Galería de imágenes en círculos */
+/* Imagen grande principal */
+/* Card */
+
+/* Galería de círculos dentro del card */
+.thumbnails {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.thumbnails img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.thumbnails img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* Lightbox */
+.lightbox {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.9);
+}
+
+.lightbox-content {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 80%;
+  border-radius: 10px;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close:hover {
+  color: #bbb;
+}
+
+#caption {
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+}
